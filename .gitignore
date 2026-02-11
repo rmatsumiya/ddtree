@@ -1,0 +1,27 @@
+# Ignore build directories
+/build/
+/bin/
+/obj/
+
+# Ignore compiled files
+*.o
+*.out
+*.exe
+
+# Ignore CMake files
+CMakeFiles/
+CMakeCache.txt
+Makefile
+cmake_install.cmake
+
+# Ignore IDE specific files
+.vscode/
+.idea/
+.cache/
+
+# Ignore container configuration
+.devcontainer/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
